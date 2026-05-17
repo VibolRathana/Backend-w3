@@ -1,0 +1,27 @@
+{
+  "name": "lab-backend-w3",
+  "version": "1.0.0",
+  "description": "",
+  "main": "test.js",
+  "types": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "ex01": "nodemon Ex01.js",
+    "ex02": "nodemon Ex02.js",
+    "ex03": "nodemon Ex03.js",
+    "ex04": "nodemon Ex04.js",
+    "ex05": "nodemon Ex05.js",
+    "ex06": "nodemon Ex06.js",
+    "ex07": "nodemon Ex07.js",
+    "ex08": "nodemon Ex08.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "express": "^5.2.1",
+    "jsdoc": "^4.0.5",
+    "nodemon": "^3.1.14"
+  }
+}
